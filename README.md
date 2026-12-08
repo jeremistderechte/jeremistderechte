@@ -1,222 +1,175 @@
-<h1 align="center">Hello 👋, I'm Jeremy</h1>
+<div align="center">
 
-<h3 align="center">Hardware-enthusiastic programmer 🚀</h3>
-<p align="center">
-  <img src="https://github.com/jeremistderechte/jeremistderechte/assets/116145963/0d11381b-6f48-4e37-bf80-eaef8e8fc83e" alt="Banner">
-</p>
-<p align="center"><i>Windows-free since early 2023, exploring the open-source universe 🐧</i></p>
-<p align="center">AMD GCN was a legendary architecture <3</p>
+# Hi, I'm Jeremy 👋
 
+**Hardware-Enthusiast · ML Developer · Open-Source Tinkerer**
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-
-<h3 align="left">Github Stats:</h3>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jeremistderechte&theme=tokyonight" alt="GitHub Stats" height="180px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeremistderechte&theme=tokyonight" alt="Top Languages" height="180px"/>
+<p>
+  <img src="https://github.com/jeremistderechte/jeremistderechte/assets/116145963/0d11381b-6f48-4e37-bf80-eaef8e8fc83e" alt="Banner" width="100%" />
 </p>
 
+*Daily-driving Linux since early 2023 — exploring open-source software, custom firmware, and enterprise hardware.*
 
+</div>
 
+---
 
-<h1 align="center">My Hardware</h1>
+## 🚀 Featured Projects
 
-<h3 align="center">Summary (GPUs)</h3>
-<table align="center">
+| Project | What I Built | Focus |
+| :--- | :--- | :--- |
+| [**PyTorch-Kepler-Wheels**](https://github.com/jeremistderechte/PyTorch-Kepler-Wheels) | Custom-compiled **PyTorch `.whl` builds** targeting legacy Nvidia Kepler GPUs (Compute Capability 3.5, e.g., Tesla K20c / K40c), keeping older datacenter hardware usable for ML workloads after official upstream support was dropped. | `PyTorch` `CUDA` `Kepler` |
+| [**tesla_k20c_bios_mod**](https://github.com/jeremistderechte/tesla_k20c_bios_mod) | Custom **vBIOS modification** for the headless Nvidia Tesla K20c (GK110) to unlock graphics APIs (enabling 3D rendering & remote gaming) alongside custom clock tuning up to 970 MHz. | `vBIOS Mod` `GK110` `Hardware` |
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages & Frameworks**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+</p>
+
+**Machine Learning & Data**
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
+</p>
+
+**Systems & Infrastructure**
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux" />
+  <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox" />
+  <img src="https://img.shields.io/badge/OpenWrt-00B5E2?style=for-the-badge&logo=openwrt&logoColor=white" alt="OpenWrt" />
+  <img src="https://img.shields.io/badge/OPNsense-D94F00?style=for-the-badge&logo=opnsense&logoColor=white" alt="OPNsense" />
+  <img src="https://img.shields.io/badge/TrueNAS-0095D5?style=for-the-badge&logo=truenas&logoColor=white" alt="TrueNAS" />
+</p>
+
+## 🖥️ Home Lab & Compute Infrastructure
+
+| Role | System / CPU | Memory | GPU / Storage | OS |
+| :--- | :--- | :--- | :--- | :--- |
+| **Main Compute Rig** | AMD Ryzen 7 5700X (8C @ 3.4 GHz) | 32 GB DDR4 | RTX 3090 24 GB FE *(Gelid Pads, 36 TFLOPS)* | Ubuntu Server LTS |
+| **ML & Remote Gaming Server** | Intel Xeon E5-2696 v2 (12C @ 2.5 GHz) | 128 GB DDR3 ECC | RTX 3060 12 GB + Tesla K40c *(1034 MHz)* / K20c *([BIOS Mod](https://github.com/jeremistderechte/tesla_k20c_bios_mod), 970 MHz)* | Proxmox VE |
+| **24/7 Thin Client** | HP T740 · Ryzen Embedded V1756B | 32 GB DDR4 | — | Proxmox VE |
+| **NAS & Media (Jellyfin)** | Intel Core i5-7500 (4C @ 3.4 GHz) | 16 GB DDR4 | 2× 16 TB RAID 1 | TrueNAS Scale |
+
+---
+
+## 🌐 Networking Stack
+
+| Role | Device | Hardware / Notes | Firmware / OS |
+| :--- | :--- | :--- | :--- |
+| **5G Modem** | TP-Link Deco X50-5G | Primary cellular uplink | Stock |
+| **Main Router** | GL.iNet Flint 2 (GL-MT6000) | Behind Deco X50-5G | OpenWrt |
+| **Firewall / Lab Router** | Fujitsu Futro S920 | AMD GX-415GA · 4 GB DDR3 | OPNsense (FreeBSD) |
+| **Access Point** | Xiaomi Redmi AC2100 | MediaTek MT7621 · 128 MB RAM | OpenWrt |
+| **Backup / Modded LTE Router** | TP-Link Archer MR600 | Custom **UART Mod** | OpenWrt |
+
+---
+
+## 💻 Daily Drivers & Mobile
+
+### Laptops
+| Role | Model | CPU & GPU | RAM & Wi-Fi | OS |
+| :--- | :--- | :--- | :--- | :--- |
+| **Daily Driver** | ThinkPad T480s | i5-8350U (4C) | 40 GB DDR4 · Intel AX210 (Wi-Fi 6E) | Arch Linux (KDE Plasma) |
+| **Mobile Workstation** | ThinkPad P53 | i7-9850H (6C) · Quadro RTX 3000 6 GB | 64 GB DDR4 · Intel AX200 (Wi-Fi 6) | Arch Linux (KDE Plasma) |
+| **Best Keyboard Experience** | ThinkPad T520 | i7-2760QM (4C) · Quadro NVS 4200M | 16 GB DDR3 · AX210 Mini PCIe *(BIOS Whitelist Mod)* | Arch Linux (i3) |
+
+### Smartphones
+* **Poco X8 Pro Max** — Primary daily driver
+* **Poco F6** — Secondary device
+* **CMF Phone 1** — Running `/e/OS`
+* **Xiaomi Mi 9T Pro (Redmi K20 Pro)** — Dev device *(TWRP · Evolution X · 90 Hz OC)*
+
+---
+
+## 🗄️ Hardware Vault & Enthusiast Corner
+
+<details>
+<summary><strong>🎮 GPU Collection (AMD GCN & Nvidia Compute/Gaming)</strong></summary>
+<br />
+
+| Model | Architecture | Memory Type | Memory Bandwidth |
+| :--- | :--- | :--- | :--- |
+| **AMD Radeon PRO VII 16 GB** | GCN 5.1 | HBM2 | 1024 GB/s |
+| **Nvidia RTX 3090 24 GB** | Ampere | GDDR6X | 936.2 GB/s |
+| **Nvidia Tesla P100 16 GB** | Pascal | HBM2 | 732.2 GB/s |
+| **2× AMD R9 Fury 4 GB** | GCN 3.0 | HBM | 512 GB/s |
+| **Nvidia RTX 3060 12 GB** | Ampere | GDDR6 | 360 GB/s |
+| **Nvidia Tesla K40c 12 GB** | Kepler | GDDR5 | 288.4 GB/s |
+| **AMD RX 590 8 GB** | GCN 4.0 | GDDR5 | 256 GB/s |
+| **AMD FirePro S10000 6 GB** | GCN 1.0 | GDDR5 | 240 GB/s |
+| **Nvidia Tesla K20c 5 GB** | Kepler | GDDR5 | 208 GB/s |
+
+</details>
+
+<details>
+<summary><strong>🔧 Extra Systems & Tools (Gaming PC, Diagnostics & 3D Printing)</strong></summary>
+<br />
+
+* **"Gaming" PC:** Ryzen 5 3600 · 16 GB DDR4 · AMD Radeon PRO VII 16 GB *(13.1 TFLOPS)* · Arch Linux *(yes, Proton is great)*
+* **Diagnostics Laptop:** ThinkPad T450s · 12 GB DDR3 · Windows 10 *(EEPROM Flashing & Car Diagnostics — the only Windows exception)*
+* **3D Printer:** Creality Ender 3 V2 *(PLA & TPU)*
+
+</details>
+
+<details>
+<summary><strong>🏆 Socket History & Personal Hardware Hall of Fame</strong></summary>
+<br />
+
+**Sockets Owned / Experienced**
+* **Intel:** `LGA 775 (771 Mod ⭐)` · `1366` · `1156` · `1155` · `1150` · `1151 (v1 & v2)` · `2011`
+* **AMD:** `AM2 (+)` · `AM3 (+)` · `AM4 ⭐`
+
+**Best Hardware Ever Built *(Personal Picks)***
+* AMD Radeon HD 7970
+* AMD Radeon R9 290(X)
+* AMD Radeon VII
+* Intel Core 2 Quad Q6600
+
+</details>
+
+<details>
+<summary><strong>📸 Kepler Modding Showcase (Custom BIOS, PyTorch & Remote Gaming)</strong></summary>
+<br />
+
+Flashing a [custom vBIOS onto the Tesla K20c](https://github.com/jeremistderechte/tesla_k20c_bios_mod) to unlock graphics APIs ([YouTube Demo](https://youtu.be/Yx7tkJtUpDI?si=lIR_cu1gvEyhPBm8)) and keeping Kepler GPUs alive for ML via [custom-built PyTorch wheels](https://github.com/jeremistderechte/PyTorch-Kepler-Wheels).
+
+<table>
   <tr>
-    <th>Name</th>
-    <th>Architecture</th>
-    <th>Memory Type</th>
-    <th>Memory Bandwith</th>
+    <td align="center" width="50%">
+      <img src="https://github.com/jeremistderechte/jeremistderechte/assets/116145963/5d90b45c-c17a-461b-afc7-98b51127d581" alt="Kepler Collection" width="320" /><br />
+      <sub><b>Old Kepler Collection</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/jeremistderechte/jeremistderechte/assets/116145963/9e357ee3-e068-413c-aa78-d205ea54963f" alt="Remote Gaming on Tesla K20c" width="320" /><br />
+      <sub><b>Remote Gaming on Tesla K20c (Unlocked Graphics APIs)</b></sub>
+    </td>
   </tr>
   <tr>
-    <td>AMD FirePro S10000 6GB</td>
-    <td>GCN 1.0</td>
-    <td>GDDR5</td>
-    <td>240 GB/s</td>
-  </tr>
-  <tr>
-    <td>2x AMD R9 Fury 4GB</td>
-    <td>GCN 3.0</td>
-    <td>HBM</td>
-    <td>512 GB/s</td>
-  </tr>
-  <tr>
-    <td>AMD RX 590 8GB</td>
-    <td>GCN 4.0</td>
-    <td>GDDR5</td>
-    <td>256 GB/s</td>
-  </tr>
-  <tr>
-    <td>AMD Radeon PRO VII 16GB</td>
-    <td>GCN 5.1</td>
-    <td>HBM2</td>
-    <td>1024 GB/s</td>
-  </tr>
-  <tr>
-    <td>Nvidia RTX 3090 24GB</td>
-    <td>Ampere</td>
-    <td>GDDR6X</td>
-    <td>936.2 GB/s</td>
-  </tr>
-  <tr>
-    <td>Nvidia RTX 3060 12GB</td>
-    <td>Ampere</td>
-    <td>GDDR6</td>
-    <td>360 GB/s</td>
-  </tr>
-  <tr>
-    <td>Nvidia Tesla P100 16GB</td>
-    <td>Pascal</td>
-    <td>HBM2</td>
-    <td>732.2 GB/s</td>
-  </tr>
-  <tr>
-    <td>Nvidia Tesla K40c 12GB</td>
-    <td>Kepler</td>
-    <td>GDDR5</td>
-    <td>288.4 GB/s</td>
-  </tr>
-  <tr>
-    <td>Nvidia Tesla K20c 5GB</td>
-    <td>Kepler</td>
-    <td>GDDR5</td>
-    <td>208 GB/s</td>
+    <td align="center" width="50%">
+      <img src="https://github.com/jeremistderechte/jeremistderechte/assets/116145963/23388cea-c7fb-423a-9d46-ca398dd76fb0" alt="GK110 Tesla K20c" width="320" /><br />
+      <sub><b>GK110 — Tesla K20c</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/jeremistderechte/jeremistderechte/assets/116145963/bef128a0-0434-4ceb-a4b6-921107abc26c" alt="GK110/GK180 Tesla K40c" width="320" /><br />
+      <sub><b>GK110 (GK180) — Tesla K40c</b></sub>
+    </td>
   </tr>
 </table>
 
+</details>
 
-<h2 align="left">Daily Drivers</h2>
+---
 
-### Laptop 💻
-- Lenovo ThinkPad T480s
-- i5-8350U (4x3.6)
-- 40 GB DDR4
-- Intel AX210 Wifi 6E
-- Arch - KDE Plasma
-
-### Mobile Workstation 💻
-- Lenovo ThinkPad P53
-- i7-9850H (6x4.6)
-- Nvidia Quadro RTX 3000 6GB Mobile
-- 64 GB DDR4
-- Intel AX200 Wifi 6
-- Arch - KDE Plasma
-
-### For the best keyboard experience 💻
-- Lenovo ThinkPad T520
-- i7-2760QM (4x3.5)
-- Nvidia Quadro NVS4200M
-- 16 GB DDR3
-- Intel AX210 Wifi 6E Mini PCIe ---> BIOS-Mod for Wifi whitelist removal
-- Arch - i3
-
-### Phone 📱
-- Poco F6
-- CMF Phone 1 (running /e/OS)
-
-<h2 align="left">Home Lab</h2>
-
-### Main Compute Rig 🖥️
-- AMD Ryzen 7 5700X (8x3.4)
-- 32 GB DDR4
-- Nvidia GeForce RTX 3090 24 GB Founders Edition w/ Gelid Thermal Pads (36 TFlops FP32) 
-- Ubuntu Server LTS
-
-### Machine Learning Rig / Server / Remote Gaming 🖥️
-- Intel Xeon E5-2696 v2 (12x2.5)
-- 128 GB DDR3 ECC
-- Nvidia GeForce RTX 3060 12 GB (14.5 TFlops FP32)
-- Nvidia Tesla K40c 12 GB @1034MHz (5.9 TFlops FP32) / Nvidia Tesla K20c 5 GB bios mod @970MHz (4.8 TFlops FP32)
-- Proxmox (based on debian)
-  
-### 24/7 Thinclient 🖥️
-- HP T740
-- AMD Ryzen Embedded V1756B (4x3.25)
-- 32 GB DDR4
-- Proxmox (based on debian)
-
-### NAS / Jellyfin 🖥️
-- i5 7500 (4x3.4)
-- 16 GB DDR4
-- 2x16TB RAID1
-- TrueNAS Scale
-
-### Router / Firewall :no_entry_sign:
-- Fujitsu Futro S920
-- AMD GX-415GA (4x1.5)
-- 4 GB DDR3
-- OPNsense (FreeBSD)
-
-### Access Point :signal_strength:
-- Xiaomi Redmi AC2100
-- MediaTek MT7621 (2x0.8)
-- 128 MB RAM
-- OpenWrt (GNU/Linux)
-
-<h2 align="left">Extra</h2>
-
-### "Gaming" PC 🖥️
-- AMD Ryzen 5 3600 (6x3.6)
-- 16 GB DDR4
-- AMD Radeon PRO VII 16GB (13.1 TFlops FP32) 
-- Arch (yes, Proton is good)
-
-### 2nd Laptop 💻
-- Lenovo ThinkPad T450s
-- 12 GB DDR3
-- Windows 10
-- EEPROM Flashing & Car-Diagnostics
-- (Unfortunately no option to use GNU/Linux here ^^)
-  
-### Dev Phone 📱
-- Xiaomi Mi 9T Pro (Redmi K20 Pro)
-- TWRP
-- Android 14 (Evolution X)
-- 90 Hz Overclock
-
-### 3D Printer
-- Creality Ender 3 V2
-- PLA & TPU
-
-### Socket experiences / owned
-#### Intel
-- 775 (771 MOD) (Legendary Platform)
-- 1366
-- 1156
-- 1155
-- 1150
-- 1151 (v1 & v2)
-- 2011
-
-#### AMD
-- AM2 (+)
-- AM3 (+)
-- AM4 (Legendary Platform)
-
-### Best Hardware ever built (in my opinion)
-- AMD Radeon HD 7970
-- AMD Radeon R9 290(X)
-- AMD Radeon VII
-- Intel Core 2 Quad Q6600
-
-### For people that really scrolled to this point <3
-
-#### My old Kepler collection
-![IMG_3435|320x271](https://github.com/jeremistderechte/jeremistderechte/assets/116145963/5d90b45c-c17a-461b-afc7-98b51127d581)
-Flashing custom bios on the Tesla K20c to activate graphics APIs (https://youtu.be/Yx7tkJtUpDI?si=lIR_cu1gvEyhPBm8)
-<br>
-
-![image](https://github.com/jeremistderechte/jeremistderechte/assets/116145963/23388cea-c7fb-423a-9d46-ca398dd76fb0)<br>
-GK110 - Tesla K20c
-
-![image](https://github.com/jeremistderechte/jeremistderechte/assets/116145963/bef128a0-0434-4ceb-a4b6-921107abc26c)<br>
-GK110 (GK180) - Tesla K40c
-
-![C4DD2E6D-4999-4C83-A21C-ECE641C7036F](https://github.com/jeremistderechte/jeremistderechte/assets/116145963/9e357ee3-e068-413c-aa78-d205ea54963f)
-Remote Gaming on Tesla K20c with now activated graphics APIs
-
-<br>
-<br>
-<p align="center">3dfx <3</p>
+<p align="center">
+  <sub>AMD GCN was a legendary architecture &lt;3 · 3dfx &lt;3</sub>
+</p>
