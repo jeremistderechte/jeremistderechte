@@ -18,7 +18,7 @@
 
 | Project | What I Built | Focus |
 | :--- | :--- | :--- |
-| [**PyTorch-Kepler-Wheels**](https://github.com/jeremistderechte/PyTorch-Kepler-Wheels) | Custom-compiled **PyTorch `.whl` builds** targeting legacy Nvidia Kepler GPUs (Compute Capability 3.5, e.g., Tesla K20c / K40c), keeping older datacenter hardware usable for ML workloads after official upstream support was dropped. | `PyTorch` `CUDA` `Kepler` |
+| [**PyTorch-Kepler-Wheels**](https://github.com/jeremistderechte/PyTorch-Kepler-Wheels) | Custom-compiled **PyTorch `.whl` builds** targeting legacy Nvidia Kepler GPUs (Compute Capability 3.5, e.g., Tesla K20c / K40c), keeping older datacenter hardware usable for ML workloads after official upstream support was dropped.<br />📖 **Article:** [How to get PyTorch working on Kepler 3.5 GPUs (Medium)](https://medium.com/@jeremistderechte/how-to-get-pytorch-working-on-kepler-3-5-gpus-e-g-tesla-k40-f7275a23b186) | `PyTorch` `CUDA` `Kepler` |
 | [**tesla_k20c_bios_mod**](https://github.com/jeremistderechte/tesla_k20c_bios_mod) | Custom **vBIOS modification** for the headless Nvidia Tesla K20c (GK110) to unlock graphics APIs (enabling 3D rendering & remote gaming) alongside custom clock tuning up to 970 MHz. | `vBIOS Mod` `GK110` `Hardware` |
 
 ---
